@@ -535,7 +535,7 @@ export default function MobileRatingScreen() {
           {submitting ? '⏳ Submitting...' : '⭐ Submit Rating'}
         </button>
 
-        {/* VYAVASTHA Branding */}}
+        {/* VYAVASTHA Branding */}
         <div style={{ textAlign: 'center', marginTop: 28 }}>
           <div style={{ fontSize: 11, color: '#9ca3af', marginBottom: 4 }}>
             Powered by
