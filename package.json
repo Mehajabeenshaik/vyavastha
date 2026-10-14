@@ -1,7 +1,7 @@
 {
-  "name": "vyavastha-app",
+  "name": "swachhata-app",
   "version": "1.0.0",
-  "description": "VYAVASTHA - AI-Powered Citizen Grievance Portal built for LovHack Season 2",
+  "description": "SWACHHATA - AI-Powered Citizen Grievance Portal built for LovHack Season 2",
   "scripts": {
     "dev": "concurrently \"npm run dev:backend\" \"npm run dev:frontend\"",
     "dev:backend": "cd backend && npm run dev",
@@ -16,7 +16,7 @@
     "concurrently": "^8.2.2"
   },
   "keywords": [
-    "vyavastha",
+    "swachhata",
     "civic tech",
     "grievance portal",
     "AI",
